@@ -8,7 +8,7 @@ The report documents unsafe filename handling, validation blocks, scheduled jobs
 
 ## Evidence and scope
 
-Script source and terminal screenshots. The [original illustrated report](https://github.com/sudoroot-ux/LetsDefend-Bash-Scripting-for-Blue-Team/blob/main/LetsDefend_Bash_Scripting_for_Blue_Team_Writeup.pdf) contains the detailed screenshots and evidence references. This is a retrospective synthesis, not a newly executed investigation.
+Script source and terminal screenshots. The [original illustrated report](report.pdf) contains the detailed screenshots and evidence references. This is a retrospective synthesis, not a newly executed investigation.
 
 ## Methodology
 

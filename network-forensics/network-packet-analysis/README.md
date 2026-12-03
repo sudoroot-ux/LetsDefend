@@ -8,7 +8,7 @@ The report records an initial unsuccessful filter, frame 2580 and stream 28, the
 
 ## Evidence and scope
 
-Wireshark, tcpdump and NetworkMiner screenshots. The [original illustrated report](https://github.com/sudoroot-ux/LetsDefend-Network-Packet-Analysis/blob/main/LetsDefend_Network_Packet_Analysis_Writeup.pdf) contains the detailed screenshots and evidence references. This is a retrospective synthesis, not a newly executed investigation.
+Wireshark, tcpdump and NetworkMiner screenshots. The [original illustrated report](report.pdf) contains the detailed screenshots and evidence references. This is a retrospective synthesis, not a newly executed investigation.
 
 ## Methodology
 

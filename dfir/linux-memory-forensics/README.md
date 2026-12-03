@@ -8,7 +8,7 @@ The report covers kernel identification, process and socket enumeration, PID/PPI
 
 ## Evidence and scope
 
-forensic.lime screenshots; Volatility 3 Framework 2.7.0. The [original illustrated report](https://github.com/sudoroot-ux/LetsDefend-Linux-Memory-Forensics/blob/main/LetsDefend_Linux_Memory_Forensics_Writeup.pdf) contains the detailed screenshots and evidence references. This is a retrospective synthesis, not a newly executed investigation.
+forensic.lime screenshots; Volatility 3 Framework 2.7.0. The [original illustrated report](report.pdf) contains the detailed screenshots and evidence references. This is a retrospective synthesis, not a newly executed investigation.
 
 ## Methodology
 

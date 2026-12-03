@@ -8,7 +8,7 @@ The earliest visible XSS-like payload is on line 876 at 2023-10-03 20:58:54 UTC,
 
 ## Evidence and scope
 
-Apache-style CSV access logs represented in terminal screenshots. The [original illustrated report](https://github.com/sudoroot-ux/LetsDefend-AWS-CloudWatch/blob/main/LetsDefend_AWS_CloudWatch_Writeup.pdf) contains the detailed screenshots and evidence references. This is a retrospective synthesis, not a newly executed investigation.
+Apache-style CSV access logs represented in terminal screenshots. The [original illustrated report](report.pdf) contains the detailed screenshots and evidence references. This is a retrospective synthesis, not a newly executed investigation.
 
 ## Methodology
 

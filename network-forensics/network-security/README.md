@@ -8,7 +8,7 @@ The report separates SNMP protocol/version evidence, FTP brute-force investigati
 
 ## Evidence and scope
 
-Screenshots of SNMP and FTP captures. The [original illustrated report](https://github.com/sudoroot-ux/LetsDefend-Network-Security/blob/main/LetsDefend_Network_Security_Writeup.pdf) contains the detailed screenshots and evidence references. This is a retrospective synthesis, not a newly executed investigation.
+Screenshots of SNMP and FTP captures. The [original illustrated report](report.pdf) contains the detailed screenshots and evidence references. This is a retrospective synthesis, not a newly executed investigation.
 
 ## Methodology
 

@@ -8,7 +8,7 @@ The report records a low-severity (2) SSH password-guessing finding in us-east-1
 
 ## Evidence and scope
 
-GuardDuty JSON finding; terminal screenshots. The [original illustrated report](https://github.com/sudoroot-ux/LetsDefend-AWS-GuardDuty-for-Blue-Team/blob/main/LetsDefend_AWS_GuardDuty_for_Blue_Team_Writeup.pdf) contains the detailed screenshots and evidence references. This is a retrospective synthesis, not a newly executed investigation.
+GuardDuty JSON finding; terminal screenshots. The [original illustrated report](report.pdf) contains the detailed screenshots and evidence references. This is a retrospective synthesis, not a newly executed investigation.
 
 ## Methodology
 

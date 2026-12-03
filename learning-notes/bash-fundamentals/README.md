@@ -8,7 +8,7 @@ The report covers variables, control flow, loops, functions and error handling, 
 
 ## Evidence and scope
 
-Ten lab screenshots and script source. The [original illustrated report](https://github.com/sudoroot-ux/LetsDefend-Introduction-to-Bash-Scripting/blob/main/LetsDefend_Introduction_to_Bash_Scripting_Writeup.pdf) contains the detailed screenshots and evidence references. This is a retrospective synthesis, not a newly executed investigation.
+Ten lab screenshots and script source. The [original illustrated report](report.pdf) contains the detailed screenshots and evidence references. This is a retrospective synthesis, not a newly executed investigation.
 
 ## Methodology
 

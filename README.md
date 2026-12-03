@@ -30,7 +30,13 @@ A curated collection of independently documented, authorised cybersecurity train
 
 ## Documentation standard
 
-Each report separates observations from interpretation, describes the original evidence and explains uncertainty. Original illustrated reports remain linked in their source repositories; no raw capture or credentials are distributed. Course notes are identified as such, not presented as real incidents. See [reporting standards](docs/reporting-standard.md).
+Each report separates observations from interpretation, describes the original evidence and explains uncertainty. Twelve original illustrated reports are stored alongside their Markdown analyses; the large Advanced Web Attacks PDF remains linked in its source repository; no raw capture or credentials are distributed. Course notes are identified as such, not presented as real incidents. See [reporting standards](docs/reporting-standard.md).
+
+## Reproducible demonstration
+
+[Offline web indicator triage](projects/web-indicator-triage/) — AI-assisted reference implementation with six passing synthetic unit tests. This is an example to review and extend, not evidence of production detection experience.
+
+[Evidence inventory](docs/evidence-inventory.md)
 
 ## Contact and profiles
 

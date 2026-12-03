@@ -8,7 +8,7 @@ The report records account, web-directory, systemd, cron and SSH authorised-key 
 
 ## Evidence and scope
 
-Thirteen lab terminal screenshots. The [original illustrated report](https://github.com/sudoroot-ux/LetsDefend---Incident-Response-on-Linux/blob/main/Incident_Response_on_Linux_Writeup.pdf) contains the detailed screenshots and evidence references. This is a retrospective synthesis, not a newly executed investigation.
+Thirteen lab terminal screenshots. The [original illustrated report](report.pdf) contains the detailed screenshots and evidence references. This is a retrospective synthesis, not a newly executed investigation.
 
 ## Methodology
 

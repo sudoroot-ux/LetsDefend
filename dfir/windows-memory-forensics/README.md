@@ -8,7 +8,7 @@ The report identifies mysqld.exe listening on port 13306, nmap.exe command-line 
 
 ## Evidence and scope
 
-fr01.mem screenshots; Volatility 3 Framework 2.5.2. The [original illustrated report](https://github.com/sudoroot-ux/LetsDefend-Windows-Memory-Forensics/blob/main/LetsDefend_Windows_Memory_Forensics_Writeup.pdf) contains the detailed screenshots and evidence references. This is a retrospective synthesis, not a newly executed investigation.
+fr01.mem screenshots; Volatility 3 Framework 2.5.2. The [original illustrated report](report.pdf) contains the detailed screenshots and evidence references. This is a retrospective synthesis, not a newly executed investigation.
 
 ## Methodology
 

@@ -8,7 +8,7 @@ The report examines SecureString, SMTP credential construction, event queries, t
 
 ## Evidence and scope
 
-Read-only PowerShell source inspection and quiz screenshots. The [original illustrated report](https://github.com/sudoroot-ux/LetsDefend-Advanced-PowerShell-for-Blue-Team/blob/main/LetsDefend_Advanced_PowerShell_for_Blue_Team_Writeup-1.pdf) contains the detailed screenshots and evidence references. This is a retrospective synthesis, not a newly executed investigation.
+Read-only PowerShell source inspection and quiz screenshots. The [original illustrated report](report.pdf) contains the detailed screenshots and evidence references. This is a retrospective synthesis, not a newly executed investigation.
 
 ## Methodology
 
