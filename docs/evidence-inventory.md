@@ -17,3 +17,4 @@ Original Git blob identifiers establish byte identity for copied reports, not au
 | [LetsDefend_Linux_Memory_Forensics_Writeup.pdf](../dfir/linux-memory-forensics/report.pdf) | `99a593344e478b0c46e414c913d4fcca9631b5f2` | Byte-identical copy |
 | [LetsDefend_Attack_Surface_Management_Writeup.pdf](../vulnerability-management/attack-surface-management/report.pdf) | `6dfea2666111c21d53795fdbac43ea39d3be598b` | Byte-identical copy |
 | [LetsDefend_Detecting_Advanced_Web_Attacks_Writeup.pdf](../detection-engineering/advanced-web-attacks/README.md) | `6910747ca2475787cc65f9f9ce148ded86a8a9fe` | Original source link only (file API size limit) |
+| [JWT Attacks and Detection](../detection-engineering/jwt-attacks-and-detection/report.pdf) | `95026ea07550d52a32ce3ca2bf53371cb9fda084` | Newly authored report; course excerpts and learner badge screenshot (cropped monochrome); no source PDF or raw logs |
