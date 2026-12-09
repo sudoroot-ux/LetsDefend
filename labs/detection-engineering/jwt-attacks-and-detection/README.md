@@ -4,6 +4,12 @@
 
 [Download the illustrated technical report (PDF)](report.pdf)
 
+**PDF edition:** Preserved training synthesis
+
+[Open PDF report](report.pdf) · [Lab index](../../README.md) · [Evidence inventory](../../../docs/evidence-inventory.md)
+
+**Contents:** [Executive summary](#executive-summary) · [Scope and methodology](#scope-and-methodology) · [Analysis and evidence](#analysis-and-evidence) · [Proposed detection and response](#proposed-detection-and-response) · [Limitations](#limitations) · [References](#references)
+
 ## Executive summary
 
 This report examines three supplied JWT Key ID (`kid`) attack scenarios. The course was completed (eight lessons, eleven questions); the learner-provided badge screenshot is reproduced in the PDF. The examples support attempted or suspected injection classifications, not successful exploitation.

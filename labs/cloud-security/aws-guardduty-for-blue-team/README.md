@@ -2,6 +2,12 @@
 
 > Independent LetsDefend training | Kadir Oruç | Technical lab analysis
 
+**PDF edition:** Original training PDF; source identity preserved
+
+[Open PDF report](report.pdf) · [Lab index](../../README.md) · [Evidence inventory](../../../docs/evidence-inventory.md)
+
+**Contents:** [Executive summary](#executive-summary) · [Evidence and scope](#evidence-and-scope) · [Methodology](#methodology) · [Analysis and evidence](#analysis-and-evidence) · [Defensive implications](#defensive-implications) · [Limitations](#limitations)
+
 ## Executive summary
 
 The report records a low-severity (2) SSH password-guessing finding in us-east-1, targeting an m3.xlarge instance. The source is recorded as 198.51.100.0 (a documentation-range address).

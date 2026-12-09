@@ -2,6 +2,12 @@
 
 > Independent LetsDefend training | Kadir Oruç | Technical lab analysis
 
+**PDF edition:** Original training PDF; source identity preserved
+
+[Open PDF report](report.pdf) · [Lab index](../../README.md) · [Evidence inventory](../../../docs/evidence-inventory.md)
+
+**Contents:** [Executive summary](#executive-summary) · [Evidence and scope](#evidence-and-scope) · [Methodology](#methodology) · [Analysis and evidence](#analysis-and-evidence) · [Defensive implications](#defensive-implications) · [Limitations](#limitations)
+
 ## Executive summary
 
 The earliest visible XSS-like payload is on line 876 at 2023-10-03 20:58:54 UTC, from 217.131.121.78. The name parameter is the strongest candidate; 61 matching lines include benign traffic.

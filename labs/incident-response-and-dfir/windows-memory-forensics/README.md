@@ -2,6 +2,12 @@
 
 > Independent LetsDefend training | Kadir Oruç | Technical lab analysis
 
+**PDF edition:** Original training PDF; source identity preserved
+
+[Open PDF report](report.pdf) · [Lab index](../../README.md) · [Evidence inventory](../../../docs/evidence-inventory.md)
+
+**Contents:** [Executive summary](#executive-summary) · [Evidence and scope](#evidence-and-scope) · [Methodology](#methodology) · [Analysis and evidence](#analysis-and-evidence) · [Defensive implications](#defensive-implications) · [Limitations](#limitations)
+
 ## Executive summary
 
 The report identifies mysqld.exe listening on port 13306, nmap.exe command-line evidence, ncat.exe associated with a remote endpoint, and credential-access artefacts. Authentication secrets remain redacted.
