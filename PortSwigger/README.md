@@ -1,9 +1,9 @@
 # PortSwigger Web Security Academy
 
-A collection of authorised web-security training reports by Kadir Oruç, organised by vulnerability category. Each lab has its own README and evidence index. Reports focus on observed results, root cause, security impact, defensive detection and remediation; secrets and operational exploit material are excluded.
+Authorised web security laboratory reports. Each title follows the Academy's original English lab name.
 
-| Category | Lab | Level | Status |
-| --- | --- | --- | --- |
-| Web Cache Deception | [Exploiting path mapping for web cache deception](web-cache-deception/exploiting-path-mapping/README.md) | Apprentice | Solved |
+| Topic | Lab | Status |
+| --- | --- | --- |
+| [Web cache deception](Web%20cache%20deception/README.md) | [Exploiting path mapping for web cache deception](Web%20cache%20deception/Exploiting%20path%20mapping%20for%20web%20cache%20deception/README.md) | Solved |
 
-Future labs will use the same category/lab structure.
+[Return to portfolio](../README.md)
